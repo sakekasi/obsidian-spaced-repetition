@@ -47,3 +47,7 @@ env.sh
 # AI Tooling
 .claude/
 .sourcerer/
+
+# headless Obsidian (devtools/obsidian.mjs)
+.obsidian-dev/
+.obsidian-cache/
