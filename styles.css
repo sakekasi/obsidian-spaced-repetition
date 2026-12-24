@@ -681,6 +681,18 @@ body:not(.is-mobile) #sr-modal-view {
   padding-left: var(--safe-area-inset-left) !important;
   padding-bottom: var(--safe-area-inset-bottom) !important;
 }
+body #sr-modal-view.modal {
+  background-color: var(--background-primary) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  opacity: 1 !important;
+}
+body.is-mobile .modal-container:has(> #sr-modal-view) > .modal-bg {
+  background-color: var(--background-primary) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  opacity: 1 !important;
+}
 
 /* src/ui/obsidian-ui-components/content-container/settings-page/settings-page.css */
 .sr-settings-tab {
