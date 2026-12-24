@@ -1,3 +1,4 @@
+import "src/ui/obsidian-ui-components/content-container/card-container/toolbar/toolbar-buttons/card-menu-button.css";
 import { Menu } from "obsidian";
 
 import { t } from "src/lang/helpers";
@@ -24,6 +25,8 @@ export default class CardMenuButtonComponent extends MenuButtonComponent {
             container,
             (evt: MouseEvent) => {
                 const cardMenu = new Menu();
+                // `dom` isn't in Obsidian's public types, so don't rely on it being there
+                (cardMenu as Menu & { dom?: HTMLElement }).dom?.addClass("sr-card-menu");
 
                 this.buildMenu(
                     cardMenu,
