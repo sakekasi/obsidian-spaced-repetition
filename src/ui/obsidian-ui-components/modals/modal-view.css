@@ -26,3 +26,21 @@ body:not(.is-mobile) #sr-modal-view {
     padding-left: var(--safe-area-inset-left) !important;
     padding-bottom: var(--safe-area-inset-bottom) !important;
 }
+
+/*
+ * Keep the review and deck screens opaque. Themes and snippets that make modals
+ * translucent ("glass" backgrounds with backdrop blur) let the note behind show
+ * through the card text, which is unreadable on a phone.
+ */
+body #sr-modal-view.modal {
+    background-color: var(--background-primary) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    opacity: 1 !important;
+}
+body.is-mobile .modal-container:has(> #sr-modal-view) > .modal-bg {
+    background-color: var(--background-primary) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    opacity: 1 !important;
+}
