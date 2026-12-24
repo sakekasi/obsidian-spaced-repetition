@@ -383,6 +383,13 @@ body:not(.is-mobile)
     display: none;
   }
 }
+.is-phone .sr-card-toolbar .sr-button {
+  flex-shrink: 0;
+  width: var(--touch-size-m);
+  height: var(--touch-size-m);
+  padding: 0 !important;
+  border-radius: 50% !important;
+}
 .is-phone .sr-card-toolbar .sr-edit-button,
 .is-phone .sr-card-toolbar .sr-reset-button,
 .is-phone .sr-card-toolbar .sr-short-menu-button,

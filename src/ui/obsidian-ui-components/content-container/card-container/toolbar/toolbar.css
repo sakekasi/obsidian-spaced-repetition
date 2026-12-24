@@ -63,6 +63,19 @@
     }
 }
 
+/*
+ * Match the round buttons Obsidian uses on phones. The size and radius are fixed
+ * because themes that change button padding or --button-radius would otherwise
+ * turn these into wide rounded rectangles.
+ */
+.is-phone .sr-card-toolbar .sr-button {
+    flex-shrink: 0;
+    width: var(--touch-size-m);
+    height: var(--touch-size-m);
+    padding: 0 !important;
+    border-radius: 50% !important;
+}
+
 .is-phone .sr-card-toolbar .sr-edit-button,
 .is-phone .sr-card-toolbar .sr-reset-button,
 .is-phone .sr-card-toolbar .sr-short-menu-button,
