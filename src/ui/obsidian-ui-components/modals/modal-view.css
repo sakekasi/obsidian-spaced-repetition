@@ -11,7 +11,9 @@
     padding: 0;
 }
 
+/* Both screens have their own close button, so hide the ones Obsidian adds to every modal */
 #sr-modal-view .modal-close-button,
+#sr-modal-view > .modal-header-button,
 #sr-modal-view .modal-header {
     display: none;
 }
