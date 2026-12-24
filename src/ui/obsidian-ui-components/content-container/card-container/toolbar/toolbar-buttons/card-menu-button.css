@@ -1,0 +1,19 @@
+/* MARK: Card menu */
+
+/*
+ * On phones Obsidian paints every menu row in a lighter color, which reads as a
+ * white panel inside the sheet. Let the rows sit directly on the sheet instead,
+ * and keep the sheet opaque so the card and answer button don't show through.
+ */
+.is-phone .menu.sr-card-menu {
+    background-color: var(--menu-background) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+
+.is-phone .menu.sr-card-menu .menu-scroll,
+.is-phone .menu.sr-card-menu .menu-group,
+.is-phone .menu.sr-card-menu .menu-item:not(.mobile-tap),
+.is-phone .menu.sr-card-menu .menu-item.is-disabled {
+    background-color: transparent !important;
+}

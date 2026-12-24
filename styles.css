@@ -488,6 +488,19 @@ body:not(.is-mobile)
   }
 }
 
+/* src/ui/obsidian-ui-components/content-container/card-container/toolbar/toolbar-buttons/card-menu-button.css */
+.is-phone .menu.sr-card-menu {
+  background-color: var(--menu-background) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+.is-phone .menu.sr-card-menu .menu-scroll,
+.is-phone .menu.sr-card-menu .menu-group,
+.is-phone .menu.sr-card-menu .menu-item:not(.mobile-tap),
+.is-phone .menu.sr-card-menu .menu-item.is-disabled {
+  background-color: transparent !important;
+}
+
 /* src/ui/obsidian-ui-components/modals/confirmation-modal.css */
 .sr-confirmation-modal-content {
   display: flex;
